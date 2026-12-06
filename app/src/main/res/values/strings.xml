@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">SOSIntervention</string>
+    <string name="app_name">SOS Intervention</string>
+    <string name="icone_specialite">Icône de spécialité</string>
+    <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
 </resources>
